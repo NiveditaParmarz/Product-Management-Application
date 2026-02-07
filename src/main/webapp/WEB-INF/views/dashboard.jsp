@@ -7,7 +7,9 @@
 </head>
 <body>
     <div class="container">
-        <h2>Please enter product details to add to stock:</h2>
+        <h2>Welcome to Product Management System!<3</h2>
+		
+		<h3 style="text-align: center;">Get started by entering your product details:</h3>
         
         <form action="/product/add" method="post" enctype="multipart/form-data">
             <div class="form-group">
