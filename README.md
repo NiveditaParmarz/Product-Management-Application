@@ -103,22 +103,6 @@ mvn spring-boot:run
 - **Login**: Use registered credentials
 - **Register**: http://localhost:8080/register
 
-## 📁 Project Structure
-
-```
-src/
-├── main/
-│   ├── java/com/example/demo/
-│   │   ├── Controller/          # REST Controllers
-│   │   ├── Service/            # Business Logic
-│   │   ├── Model/              # JPA Entities
-│   │   ├── Repository/         # Data Access Layer
-│   │   └── Config/            # Spring Security Config
-│   └── webapp/
-│       ├── WEB-INF/views/       # JSP Pages
-│       └── css/               # Stylesheets
-└── test/                     # Unit Tests
-```
 
 ## 🔐 Security Configuration
 
@@ -189,18 +173,6 @@ src/
 - `POST /product/update` - Update product
 - `GET /product/delete/{id}` - Delete product
 
-## 🧪 Testing
-
-### Run Unit Tests:
-```bash
-mvn test
-```
-
-### Test Coverage:
-- **UserService Tests** - User registration and authentication
-- **ProductService Tests** - Product CRUD operations
-- **Controller Tests** - Web layer testing
-- **Security Tests** - Authentication and authorization
 
 ## 🔧 Troubleshooting
 
@@ -234,21 +206,3 @@ mvn test
 - **Session Management**: Handled by Spring Security
 - **Database Schema**: Auto-created by Hibernate (ddl-auto=update)
 
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Add tests if applicable
-5. Submit a pull request
-
-## 📄 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-## 👥 Author
-
-- **Name**: [Your Name]
-- **Email**: [Your Email]
-- **Project**: Advanced Product Management System
-- **Duration**: January 2024 - February 2024
